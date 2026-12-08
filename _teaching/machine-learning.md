@@ -40,4 +40,5 @@ location: ""
  30. [Графовые нейронные сети.](/files/Machine_Learning_GraphNN.pdf)
  31. [Модели Mixture-of-Experts.](/files/Mixture_of_Experts.pdf)
  32. [Модели оценки эффекта воздействия](/files/ML_Treatment_effect.pdf)
- 
+ 33. [Flow Matching](/files/Flow_Matching.pdf)
+ 34. [HyperNets](/files/HyperNets.pdf)
